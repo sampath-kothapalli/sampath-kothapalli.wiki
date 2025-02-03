@@ -21,3 +21,16 @@
 </table>
 
 </div>
+
+
+<div align="center">
+  <table>
+    <tr>
+      <td><a href="https://github.com/sampath-kothapalli/wiki">🏠 Home</a></td>
+      <td><a href="https://github.com/sampath-kothapalli/wiki/Projects">📂 Projects</a></td>
+      <td><a href="https://github.com/sampath-kothapalli/wiki/Python-Projects">🐍 Python</a></td>
+      <td><a href="https://github.com/sampath-kothapalli/wiki/SQL-Projects">🗄 SQL</a></td>
+      <td><a href="https://github.com/sampath-kothapalli/wiki/Machine-Learning">🤖 ML</a></td>
+    </tr>
+  </table>
+</div>
