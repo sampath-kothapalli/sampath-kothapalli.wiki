@@ -5,7 +5,7 @@
     <td width="50%">
       <img src="https://sampath-kothapalli.github.io/myportfolio/static/media/python-project-4.3d78de45547964335da0.jpg" alt="CRM Analysis" width="100%">
       <h3 align="center">
-        <a href="https://github.com/yourusername/crm-analysis">CRM Analysis</a>
+        <a href="https://github.com/sampath-kothapalli/crm-analysis">CRM Analysis</a>
       </h3>
       <p align="center">Analyzing customer retention and RFM scoring for segmentation.</p>
       
@@ -25,9 +25,9 @@
       <p><strong>Insights:</strong> Identified high-value segments with low engagement, informing targeted marketing strategies.</p>
     </td>
     <td width="50%">
-      <img src="https://via.placeholder.com/600x300" alt="Netflix Visualization" width="100%">
+      <img src="https://github.com/sampath-kothapalli/sampath-kothapalli/wiki/images/Netflix-Visualization.jpg" alt="Netflix Visualization" width="100%">
       <h3 align="center">
-        <a href="https://github.com/yourusername/netflix-visualization">Netflix Visualization for Content Strategy</a>
+        <a href="https://github.com/sampath-kothapalli/netflix-visualization">Netflix Visualization for Content Strategy</a>
       </h3>
       <p align="center">Analyzing viewing trends to optimize Netflix's content strategy.</p>
       
