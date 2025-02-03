@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td width="50%">
-      <img src="https://sampath-kothapalli.github.io/myportfolio/static/media/python-project-4.3d78de45547964335da0.jpg" alt="CRM Analysis" width="60%">
+      <img src="https://sampath-kothapalli.github.io/myportfolio/static/media/python-project-4.3d78de45547964335da0.jpg" alt="CRM Analysis" width="30%">
       <h3 align="center">
         <a href="https://github.com/sampath-kothapalli/crm-analysis">CRM Analysis</a>
       </h3>
