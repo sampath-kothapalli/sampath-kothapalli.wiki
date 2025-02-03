@@ -20,9 +20,9 @@ I’m dedicated to continuous learning and excited to contribute to the **data-d
 ## 📌 **Projects**
 Explore projects by category:
 
-[SQL Projects](https://github.com/yourusername/yourrepo/wiki/SQL-Projects) |  
-[Python Projects](https://github.com/yourusername/yourrepo/wiki/Python-Projects) |  
-[Tableau Projects](https://github.com/yourusername/yourrepo/wiki/Tableau-Projects)
+[SQL](https://github.com/yourusername/yourrepo/wiki/SQL-Projects) 
+[Python](https://github.com/yourusername/yourrepo/wiki/Python-Projects) 
+[Tableau](https://github.com/yourusername/yourrepo/wiki/Tableau-Projects)
 
 Click the links above to explore detailed project breakdowns!
 
