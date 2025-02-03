@@ -1,11 +1,28 @@
-# Welcome to My Portfolio 👋
+<div align="center">
+  <h2>Welcome to my Portfolio</h2>
+</div>
 
-## 🏆 **Hi! I'm Sampath Kumar**
-I am a **data enthusiast** driven by a passion for transforming raw data into **actionable insights** that drive business success.  
-My journey into **data analytics** stems from a deep curiosity to solve complex challenges and uncover meaningful trends.
-
-Looking ahead, I am eager to take on a **Data Analyst role**, where I can combine my **technical skills, analytical mindset, and collaborative approach** to deliver impactful business outcomes.  
-I’m dedicated to continuous learning and excited to contribute to the **data-driven transformation** of businesses.
+<table>
+  <tr>
+    <td width="30%">
+      <img src="https://sampath-kothapalli.github.io/myportfolio/static/media/myimage.1d930c2f74cb27de0588.jpg" width="100%" style="border-radius: 10px;">
+    </td>
+    <td width="70%">
+      <h1>Hi! I'm Sampath Kumar 👋</h1>
+      <p>
+        I am a <strong>data enthusiast</strong> driven by a passion for transforming raw data into <strong>actionable insights</strong> 
+        that drive business success. My journey into <strong>data analytics</strong> stems from a deep curiosity to solve 
+        complex challenges and uncover meaningful trends.
+      </p>
+      <p>
+        Looking ahead, I am eager to take on a <strong>Data Analyst role</strong>, where I can combine my 
+        <strong>technical skills, analytical mindset, and collaborative approach</strong> to deliver impactful 
+        business outcomes. I’m dedicated to continuous learning and excited to contribute to the 
+        <strong>data-driven transformation</strong> of businesses.
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -18,26 +35,36 @@ I’m dedicated to continuous learning and excited to contribute to the **data-d
 ---
 
 ## 📌 **Projects**
-Explore projects by category:
-
-[SQL](https://github.com/yourusername/yourrepo/wiki/SQL-Projects) 
-[Python](https://github.com/yourusername/yourrepo/wiki/Python-Projects) 
-[Tableau](https://github.com/yourusername/yourrepo/wiki/Tableau-Projects)
-
-Click the links above to explore detailed project breakdowns!
+### **Explore Projects by Category**
+[![SQL](https://img.shields.io/badge/SQL-Projects-blue?style=for-the-badge)](https://github.com/yourusername/yourrepo/wiki/SQL-Projects)  
+[![Python](https://img.shields.io/badge/Python-Projects-yellow?style=for-the-badge)](https://github.com/yourusername/yourrepo/wiki/Python-Projects)  
+[![Tableau](https://img.shields.io/badge/Tableau-Projects-orange?style=for-the-badge)](https://github.com/yourusername/yourrepo/wiki/Tableau-Projects)  
 
 ---
 
 ## 🔹 **Featured Projects**
-### **CRM Analysis**
-📊 **Description:** Analyzing customer retention and RFM scoring for segmentation.  
-🔧 **Tools Used:** SQL, Python, Tableau  
-📂 **GitHub Repo:** [CRM Analysis](https://github.com/yourusername/crm-analysis)  
+<div align="center">
+  
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://via.placeholder.com/600x300" alt="CRM Analysis" width="100%">
+      <h3 align="center">
+        <a href="https://github.com/yourusername/crm-analysis">CRM Analysis</a>
+      </h3>
+      <p align="center">Analyzing customer retention and RFM scoring for segmentation.</p>
+    </td>
+    <td width="50%">
+      <img src="https://via.placeholder.com/600x300" alt="Netflix Visualization" width="100%">
+      <h3 align="center">
+        <a href="https://github.com/yourusername/netflix-visualization">Netflix Visualization for Content Strategy</a>
+      </h3>
+      <p align="center">Analyzing viewing trends to optimize Netflix's content strategy.</p>
+    </td>
+  </tr>
+</table>
 
-### **Netflix Visualization for Content Strategy**
-📊 **Description:** Analyzing Netflix data to optimize content strategy.  
-🔧 **Tools Used:** Python (Pandas, Matplotlib, Seaborn)  
-📂 **GitHub Repo:** [Netflix Visualization](https://github.com/yourusername/netflix-visualization)  
+</div>
 
 ---
 
@@ -61,4 +88,3 @@ Click the links above to explore detailed project breakdowns!
 📩 **Email:** [Your Email]  
 🔗 **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/in/sampath-kumar/)  
 💻 **GitHub:** [Your GitHub Profile](https://github.com/yourusername)  
-
