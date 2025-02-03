@@ -4,10 +4,7 @@
 
 <table>
   <tr>
-    <td width="30%">
-      <img src="https://sampath-kothapalli.github.io/myportfolio/static/media/myimage.1d930c2f74cb27de0588.jpg" width="100%" style="border-radius: 10px;">
-    </td>
-    <td width="70%">
+    <td width="100%">
       <h1>Hi! I'm Sampath Kumar 👋</h1>
       <p>
         I am a <strong>data enthusiast</strong> driven by a passion for transforming raw data into <strong>actionable insights</strong> 
